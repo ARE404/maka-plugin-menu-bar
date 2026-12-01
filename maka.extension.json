@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "maka.menu-bar",
+  "displayName": "Menu Bar",
+  "description": "Arrange macOS menu bar items and group them in the Maka Deck.",
+  "localizations": {
+    "zh-CN": {
+      "displayName": "菜单栏",
+      "description": "排列 macOS 菜单栏项目，并在 Maka Deck 中分组使用。"
+    }
+  },
+  "application": {
+    "ui": {
+      "module": "ui.js",
+      "configuration": {
+        "type": "object",
+        "additionalProperties": false
+      },
+      "imports": {},
+      "contributions": {
+        "tool": {
+          "kind": "view",
+          "contract": "maka.quick-launcher.tool"
+        },
+        "preferences": {
+          "kind": "settings",
+          "title": "Menu Bar"
+        }
+      }
+    }
+  }
+}
